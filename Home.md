@@ -81,7 +81,7 @@ A place to store important references.
 		"4CA0FE",
 		52.5531, (lat)
 		13.2362, (lon)
-		261,
+		261,     (track)
 		2175,    (alt)
 		149,     (spd)
 		"0000",
