@@ -78,7 +78,7 @@ A place to store important references.
 	"full_count":14075,
 	"version":4,
 	"2273b640":[
-		"4CA0FE",
+		"4CA0FE",(id)
 		52.5531, (lat)
 		13.2362, (lon)
 		261,     (track)
@@ -92,7 +92,7 @@ A place to store important references.
 		"TXL",   (start)
 		"DUB",   (finish)
 		"EI339", (flight) 
-		0,
+		0,       (is on the ground)
 		1856,
 		"EIN33L",
 		0,
