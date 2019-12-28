@@ -72,6 +72,27 @@ A place to store important references.
 
 ```
 
+### Aircraft information
+F24 sends the ICAO aircraft designation in their payload.
+A POST request to https://www4.icao.int/doc8643/External/AircraftTypes
+retrieves information on all aircraft, including the number of engines
+
+```
+[
+    {
+        "ModelFullName": "Dornier 328JET",
+        "Description": "L2J",
+        "WTC": "M",
+        "Designator": "J328",
+        "ManufacturerCode": "328 SUPPORT SERVICES",
+        "AircraftDescription": "LandPlane",
+        "EngineCount": "2",
+        "EngineType": "Jet"
+    },
+...
+]
+```
+
 ### Flights
 ```
 {
