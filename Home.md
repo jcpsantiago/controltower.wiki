@@ -75,7 +75,8 @@ A place to store important references.
 ### Aircraft information
 F24 sends the ICAO aircraft designation in their payload.
 A POST request to https://www4.icao.int/doc8643/External/AircraftTypes
-retrieves information on all aircraft, including the number of engines
+retrieves information on all aircraft, including the number of engines.
+The ICAO updates this list regularly.
 
 ```
 [
@@ -107,7 +108,7 @@ retrieves information on all aircraft, including the number of engines
 		149,     (spd)
 		"0000",  (squawk)
 		"F-EDDT2",(radar)
-		"A321",  (aircraft)
+		"A321",  (ICAO aircraft designation)
 		"EI-CPG",(registration)
 		1570910889,(timestamp)
 		"TXL",   (start)
