@@ -84,19 +84,19 @@ A place to store important references.
 		261,     (track)
 		2175,    (alt)
 		149,     (spd)
-		"0000",
-		"F-EDDT2",
+		"0000",  (squawk)
+		"F-EDDT2",(radar)
 		"A321",  (aircraft)
-		"EI-CPG",
-		1570910889,
+		"EI-CPG",(registration)
+		1570910889,(timestamp)
 		"TXL",   (start)
 		"DUB",   (finish)
 		"EI339", (flight) 
 		0,       (is on the ground)
-		1856,
-		"EIN33L",
-		0,
-		"EIN"
+		1856,    (rate of climb)
+		"EIN33L",(ICAO ATC call signature)
+		0,       (is it a glider?)
+		"EIN"    (ICAO ATC call sign)
 	],
 	"22739806":[
                 ...
